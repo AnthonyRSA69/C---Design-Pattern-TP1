@@ -1,0 +1,12 @@
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\src\AutoNova.Creation\bin\Debug\net10.0\AutoNova.Creation.deps.json
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\src\AutoNova.Creation\bin\Debug\net10.0\AutoNova.Creation.dll
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\src\AutoNova.Creation\bin\Debug\net10.0\AutoNova.Creation.pdb
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\src\AutoNova.Creation\obj\Debug\net10.0\AutoNova.Creation.csproj.AssemblyReference.cache
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\src\AutoNova.Creation\obj\Debug\net10.0\AutoNova.Creation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\src\AutoNova.Creation\obj\Debug\net10.0\AutoNova.Creation.AssemblyInfoInputs.cache
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\src\AutoNova.Creation\obj\Debug\net10.0\AutoNova.Creation.AssemblyInfo.cs
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\src\AutoNova.Creation\obj\Debug\net10.0\AutoNova.Creation.csproj.CoreCompileInputs.cache
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\src\AutoNova.Creation\obj\Debug\net10.0\AutoNova.Creation.dll
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\src\AutoNova.Creation\obj\Debug\net10.0\refint\AutoNova.Creation.dll
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\src\AutoNova.Creation\obj\Debug\net10.0\AutoNova.Creation.pdb
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\src\AutoNova.Creation\obj\Debug\net10.0\ref\AutoNova.Creation.dll
