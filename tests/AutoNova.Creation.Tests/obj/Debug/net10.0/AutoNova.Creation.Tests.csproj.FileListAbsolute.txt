@@ -100,3 +100,4 @@ C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\tests
 C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\tests\AutoNova.Creation.Tests\obj\Debug\net10.0\AutoNova.Creation.Tests.pdb
 C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\tests\AutoNova.Creation.Tests\obj\Debug\net10.0\AutoNova.Creation.Tests.genruntimeconfig.cache
 C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\tests\AutoNova.Creation.Tests\obj\Debug\net10.0\ref\AutoNova.Creation.Tests.dll
+C:\Users\antho\Documents\PRO\ISITECH\ESI 4\C Sharp - Design Pattern\depart\tests\AutoNova.Creation.Tests\obj\Debug\net10.0\AutoNova.Creation.Tests.sourcelink.json
